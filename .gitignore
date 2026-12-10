@@ -1,0 +1,8 @@
+# Pastas de saída
+resultados/
+
+# Arquivos de relatório
+relatorio.ms
+relatorio.md
+relatorio_ABNT.pdf
+gerar_pdf_abnt.py
