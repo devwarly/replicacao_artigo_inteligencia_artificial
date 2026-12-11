@@ -1,0 +1,13 @@
+Algoritmo;Configuracao;Acuracia;Kappa;IC_inf;IC_sup;TNI;Valor_P;F1_weighted
+Naive Bayes;GaussianNB();0.6599;0.4259;0.6287;0.6911;0.4994;4.19e-22;0.6432
+Arvore de Decisao;DecisionTreeClassifier(random_state=42);0.6972;0.5105;0.6669;0.7274;0.4994;6.69e-33;0.6994
+Random Forest;RandomForestClassifier(random_state=42);0.7672;0.606;0.7394;0.7951;0.4994;3.65e-60;0.7539
+SVM;"Pipeline(steps=[('standardscaler', StandardScaler()),
+                ('svc', SVC(kernel='linear', random_state=42))])";0.7559;0.5911;0.7276;0.7842;0.4994;4.18e-55;0.7476
+Regressao Logistica;"Pipeline(steps=[('standardscaler', StandardScaler()),
+                ('logisticregression',
+                 LogisticRegression(max_iter=2000, random_state=42))])";0.7684;0.6091;0.7406;0.7962;0.4994;1.1e-60;0.7531
+Redes Neurais;"Pipeline(steps=[('standardscaler', StandardScaler()),
+                ('mlpclassifier',
+                 MLPClassifier(hidden_layer_sizes=(5,), max_iter=1000,
+                               random_state=42))])";0.7548;0.5872;0.7265;0.7831;0.4994;1.29e-54;0.7411

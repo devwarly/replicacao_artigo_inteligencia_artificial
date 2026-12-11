@@ -13,13 +13,12 @@ from config import LABELS
 
 
 def intervalo_confianca(acuracia: float, n: int) -> tuple[float, float]:
-    """Intervalo de confiança de 95% pela aproximação normal (como no artigo)."""
+    # IC de 95% pela aproximação normal, como no artigo
     erro = 1.96 * np.sqrt(acuracia * (1 - acuracia) / n)
     return (max(0.0, acuracia - erro), min(1.0, acuracia + erro))
 
 
 def avaliar(modelo, X_treino, X_teste, y_treino, y_teste) -> dict:
-    """Ajusta o modelo e calcula as métricas usadas no artigo."""
     modelo.fit(X_treino, y_treino)
     previsoes = modelo.predict(X_teste)
 
@@ -49,5 +48,5 @@ def avaliar(modelo, X_treino, X_teste, y_treino, y_teste) -> dict:
 def delta_pontos_percentuais(
     acuracia_replicacao: float, acuracia_artigo: float
 ) -> float:
-    """Diferença de acurácia em pontos percentuais (replicação - artigo)."""
+    # Diferença em pontos percentuais: replicação - artigo
     return (acuracia_replicacao - acuracia_artigo) * 100

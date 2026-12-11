@@ -1,5 +1,3 @@
-"""Constantes compartilhadas por todos os módulos da replicação."""
-
 from __future__ import annotations
 
 from pathlib import Path

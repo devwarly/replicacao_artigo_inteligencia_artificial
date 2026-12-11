@@ -1,0 +1,7 @@
+Algoritmo;Acuracia_artigo;Acuracia_replicacao;Delta_pontos_percentuais;Kappa_artigo;Kappa_replicacao;IC_artigo;IC_replicacao;Observacao
+Naive Bayes;0.6942;0.6599;-3.43;0.5095;0.4259;0.6627-0.7245;0.6287-0.6911;
+Arvore de Decisao;0.6942;0.6972;0.3;0.5717;0.5105;0.7104-0.7693;0.6669-0.7274;Artigo: Quadro 04 = 0,6942, mas texto/Figura 06 citam ~0,7407
+Random Forest;0.778;0.7672;-1.08;0.627;0.606;0.7491-0.8050;0.7394-0.7951;
+SVM;0.773;0.7559;-1.71;0.6154;0.5911;0.7495-0.7953;0.7276-0.7842;
+Regressao Logistica;0.767;0.7684;0.14;0.6062;0.6091;0.7433-0.7895;0.7406-0.7962;
+Redes Neurais;0.7594;0.7548;-0.46;0.5861;0.5872;0.7355-0.7822;0.7265-0.7831;

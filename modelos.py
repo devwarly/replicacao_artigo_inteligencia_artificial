@@ -13,12 +13,12 @@ from config import RANDOM_STATE
 
 
 def criar_random_forest() -> RandomForestClassifier:
-    """Random Forest com 100 árvores (ntree = 100 no artigo)."""
+    # 100 árvores (ntree = 100 no artigo)
     return RandomForestClassifier(n_estimators=100, random_state=RANDOM_STATE)
 
 
 def criar_arvore(profundidade: int | None = None) -> DecisionTreeClassifier:
-    """Árvore de decisão; 'profundidade' limita apenas visualizações."""
+    # A profundidade limita apenas as visualizações
     if profundidade is None:
         return DecisionTreeClassifier(random_state=RANDOM_STATE)
     return DecisionTreeClassifier(
@@ -27,7 +27,6 @@ def criar_arvore(profundidade: int | None = None) -> DecisionTreeClassifier:
 
 
 def construir_modelos() -> dict:
-    """Modelos equivalentes aos seis algoritmos empregados no artigo."""
     return {
         "Naive Bayes": GaussianNB(),
         "Arvore de Decisao": criar_arvore(),

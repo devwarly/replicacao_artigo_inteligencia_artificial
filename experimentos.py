@@ -14,7 +14,6 @@ from referencias import (
 
 
 def executar_base_completa(X_treino, X_teste, y_treino, y_teste):
-    """Aplica os seis algoritmos na base completa (Quadro 04 do artigo)."""
     print("\n" + "=" * 78)
     print("BASE COMPLETA - APLICACAO DOS SEIS ALGORITMOS")
     print("=" * 78)
@@ -65,7 +64,6 @@ def executar_base_completa(X_treino, X_teste, y_treino, y_teste):
 
 
 def executar_subconjuntos(X, X_treino, X_teste, y_treino, y_teste):
-    """Aplica Random Forest(100) nos quatro subconjuntos (Quadro 05)."""
     print("\n" + "=" * 78)
     print("SUBCONJUNTOS - RANDOM FOREST (ntree = 100)")
     print("=" * 78)

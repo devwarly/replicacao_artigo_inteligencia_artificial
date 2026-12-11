@@ -1,0 +1,5 @@
+Base;Atributos;Acuracia_artigo;Acuracia_replicacao;Delta_pontos_percentuais;Atributo_raiz_replicacao
+A - Familiares;5;0.5155;0.4599;-5.56;Mother's occupation
+B - Pessoais;6;0.5362;0.5435;0.73;Age at enrollment
+C - Socioeconomicos;6;0.6018;0.6034;0.16;Tuition fees up to date
+D - Academicos;19;0.735;0.7446;0.96;Curricular units 2nd sem (approved)

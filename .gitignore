@@ -1,8 +1,10 @@
-# Pastas de saída
-resultados/
+# Cache do Python
+__pycache__/
+*.pyc
 
-# Arquivos de relatório
-relatorio.ms
+# Geração do relatório (não versionar)
 relatorio.md
 relatorio_ABNT.pdf
 gerar_pdf_abnt.py
+pdf/
+resultados/_passagem1.pdf

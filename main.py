@@ -5,8 +5,8 @@ import pandas as pd
 from config import SAIDA
 from dados import carregar_base, dividir_base
 from experimentos import executar_base_completa, executar_subconjuntos
-from visualizacao import (
-    plotar_arvore,
+from graficos import (
+    plotar_arvore_base,
     plotar_arvores_subconjuntos,
     plotar_comparacao,
     plotar_matrizes,
@@ -14,7 +14,6 @@ from visualizacao import (
 
 
 def main() -> None:
-    """Executa o pipeline completo e grava tabelas e figuras."""
     SAIDA.mkdir(exist_ok=True)
 
     X, y = carregar_base()
@@ -35,14 +34,7 @@ def main() -> None:
     print(f"\nMelhor modelo: {melhor_nome} ({resultados[melhor_nome]['acuracia']:.4f})")
 
     plotar_matrizes(resultados)
-    plotar_arvore(
-        X.to_numpy(),
-        list(X.columns),
-        y,
-        "Arvore de decisao - base completa (profundidade 5)",
-        SAIDA / "arvore_base_completa.png",
-        profundidade=5,
-    )
+    plotar_arvore_base(X, y)
 
     # Subconjuntos: Random Forest(100) (Quadro 05)
     linhas_sub, linhas_comparacao_sub = executar_subconjuntos(
